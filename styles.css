@@ -13,6 +13,8 @@ p{margin:0 0 14px}
 .bar{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:10px max(16px,calc((100% - 1120px)/2));background:rgba(241,242,240,.92);backdrop-filter:blur(8px);transform:translateY(-100%);transition:transform .4s}
 .bar.show{transform:none}
 .logo{display:flex;align-items:center;gap:8px;font:700 16px Unbounded,sans-serif;text-decoration:none}
+.logo img{height:40px;width:auto}
+@media(max-width:640px){.logo img{height:32px}}
 .bar nav{display:flex;gap:18px;align-items:center;font-size:15px}
 .bar nav a:not(.btn){text-decoration:none}
 @media(max-width:640px){.bar nav a:not(.btn){display:none}}
